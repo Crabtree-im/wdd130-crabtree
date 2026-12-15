@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laws & Rights - Service Dog Law & Support</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="content">
+        <header>
+            <a id="logo_link" href="index.html">
+                <h1 class="logo">Service Dog Law & Support</h1>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="laws.html">Laws & Rights</a>
+                <a href="blog.html">Blog & Stories</a>
+                <a href="lifecycle.html">Life Cycle Guide</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Laws & Rights</h1>
+            <h2>Understand Your Legal Protections</h2>
+
+            <section class="content-section">
+                <h2>The Americans with Disabilities Act (ADA)</h2>
+                <p>The ADA is the primary federal law that protects the rights of people with disabilities and their service dogs. Under the ADA, a service dog is defined as a dog that has been individually trained to perform specific tasks or work directly related to a person's disability.</p>
+                <p><strong>Key ADA Protections Include:</strong></p>
+                <ul style="margin-left: 2rem;">
+                    <li>Public access rights in businesses open to the public</li>
+                    <li>Housing accommodations in rental properties</li>
+                    <li>Air travel accommodations</li>
+                    <li>Workplace accommodations</li>
+                    <li>Educational accommodations</li>
+                </ul>
+            </section>
+
+            <section class="content-section">
+                <h2>Public Access Rights</h2>
+                <p>Your service dog has the legal right to accompany you in public spaces where pets are typically not allowed. This includes:</p>
+                <ul style="margin-left: 2rem;">
+                    <li>Restaurants and cafes</li>
+                    <li>Retail stores and shopping centers</li>
+                    <li>Hotels and lodging facilities</li>
+                    <li>Airports and airplanes</li>
+                    <li>Public transportation</li>
+                    <li>Schools and universities</li>
+                    <li>Government buildings</li>
+                    <li>Hospitals and medical facilities</li>
+                </ul>
+                <p>Businesses are only allowed to ask two questions: (1) Is the dog a service animal? (2) What tasks has it been trained to perform?</p>
+            </section>
+
+            <section class="content-section">
+                <h2>Housing Rights</h2>
+                <p>Under the Fair Housing Act, landlords and housing providers must make reasonable accommodations for service dogs, even if their property has a "no pets" policy. You have the right to live in rental housing with your service dog.</p>
+                <p><strong>What You Should Know:</strong></p>
+                <ul style="margin-left: 2rem;">
+                    <li>You cannot be charged pet deposits or fees for your service dog</li>
+                    <li>Your service dog cannot be restricted by breed or size limitations</li>
+                    <li>Housing providers can only ask if you have a disability and if your dog performs specific tasks</li>
+                    <li>You may be asked for documentation from a healthcare provider</li>
+                </ul>
+            </section>
+
+            <section class="content-section">
+                <h2>Air Travel</h2>
+                <p>Under the Air Carrier Access Act (ACAA), airlines must allow service dogs in the cabin with their handlers at no additional charge. Your service dog will travel as an in-cabin companion.</p>
+                <p><strong>What to Know Before Flying:</strong></p>
+                <ul style="margin-left: 2rem;">
+                    <li>Notify the airline at least 48 hours before your flight</li>
+                    <li>Your dog must remain under control at all times</li>
+                    <li>Your dog cannot occupy a seat or block aisles</li>
+                    <li>No fees or charges can be imposed for your service dog</li>
+                    <li>International airlines may have different requirements</li>
+                </ul>
+            </section>
+
+            <section class="content-section">
+                <h2>Employment Rights</h2>
+                <p>Under the ADA, employers must make reasonable accommodations for employees with service dogs. Your service dog may accompany you in the workplace in most situations.</p>
+                <p>If your employer refuses reasonable accommodation for your service dog, this may constitute disability discrimination under federal law.</p>
+            </section>
+
+            <section class="content-section">
+                <h2>Disclosure and Documentation</h2>
+                <p>While you are not required to have official certification or documentation for your service dog, it can be helpful in certain situations. The ADA does not mandate any specific form of ID, vest, or registration.</p>
+                <p><strong>Important:</strong> Be cautious of online services claiming to "certify" or "register" your service dog. These services have no legal authority and are often scams.</p>
+            </section>
+
+            <section class="content-section">
+                <h2>What to Do If Your Rights Are Violated</h2>
+                <p>If you experience discrimination based on your service dog:</p>
+                <ol style="margin-left: 2rem;">
+                    <li>Document the incident (date, time, location, what happened)</li>
+                    <li>Get the name and contact info of the business or organization</li>
+                    <li>Contact the ADA National Network at 1-800-949-4232</li>
+                    <li>File a complaint with the Department of Justice</li>
+                    <li>Consider consulting with a disability rights attorney</li>
+                </ol>
+            </section>
+
+            <section class="content-section" style="background-color: #ecf0f1;">
+                <h2>Need Legal Help?</h2>
+                <p><strong>ADA National Network:</strong> 1-800-949-4232</p>
+                <p><strong>Department of Justice ADA Hotline:</strong> 1-800-514-0301</p>
+                <p><strong>Legal Aid:</strong> Contact your local legal aid society for low-cost or free legal assistance</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Service Dog Law & Support &copy; 2024 - Ian Crabtree</p>
+            <p><a href="laws.html">Laws & Rights</a> | <a href="blog.html">Blog</a> | <a href="contact.html">Contact</a></p>
+            <div class="social">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/facebook.svg" alt="fb icon">
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/twitter.svg" alt="twitter icon">
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/instagram.png" alt="instagram icon">
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

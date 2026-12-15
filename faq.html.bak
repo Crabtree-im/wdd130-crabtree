@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Service Dog Law & Support</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="content">
+        <header>
+            <a id="logo_link" href="index.html">
+                <h1 class="logo">Service Dog Law & Support</h1>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="laws.html">Laws & Rights</a>
+                <a href="blog.html">Blog & Stories</a>
+                <a href="lifecycle.html">Life Cycle Guide</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Frequently Asked Questions</h1>
+
+            <section class="content-section">
+                <h2>General Questions About Service Dogs</h2>
+
+                <article class="faq-item">
+                    <h3>What is a service dog?</h3>
+                    <p>A service dog is a specially trained dog that performs specific tasks or work for a person with a disability. These tasks are directly related to the person's disability and may include mobility assistance, seizure alert, guide work, alert to sounds, psychiatric support, and other specialized duties.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>How is a service dog different from an emotional support animal (ESA)?</h3>
+                    <p>Service dogs are individually trained to perform specific tasks for people with disabilities and have public access rights under the ADA. Emotional support animals provide comfort through companionship but do not have public access rights and are not required to have specialized training.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>What types of disabilities qualify for a service dog?</h3>
+                    <p>Service dogs can be trained for many disabilities including: physical disabilities (mobility, balance), visual impairments, hearing loss, diabetes, epilepsy, PTSD, autism spectrum disorder, and psychiatric disabilities. If a person has a disability that significantly limits major life activities and needs a dog to perform specific tasks, they may qualify.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>How much does a service dog cost?</h3>
+                    <p>Service dogs typically cost between $20,000 and $60,000, with some specialized dogs costing even more. Some organizations provide free or reduced-cost service dogs to those who qualify. Many grants and funding organizations can help offset these costs.</p>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <h2>Legal Rights and Public Access</h2>
+
+                <article class="faq-item">
+                    <h3>Where can I take my service dog?</h3>
+                    <p>Under the ADA, service dogs are allowed in public places where pets are not normally permitted, including restaurants, stores, airports, hotels, and public transportation. However, service dogs may be excluded if they are disruptive or pose a direct threat to health or safety.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Can businesses ask questions about my service dog?</h3>
+                    <p>Yes, but only two specific questions are allowed under ADA rules: (1) Is the dog a service animal required because of a disability? and (2) What work or task has the dog been trained to perform? Staff cannot ask for certification, medical records, or require a demonstration of the dog's abilities.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>What can I do if a business denies my service dog access?</h3>
+                    <p>You can file a complaint with the ADA National Network or the Department of Justice. You may also pursue legal action if the business violates your rights. Documenting the incident with dates, times, and witnesses is helpful.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Do I need certification or identification for my service dog?</h3>
+                    <p>No. The ADA does not require service dogs to wear vests, tags, or carry ID cards. However, many handlers choose to have identification to help with public access. Only official ADA documentation applies; companies selling "service dog certifications" online are fraudulent.</p>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <h2>Training and Responsibilities</h2>
+
+                <article class="faq-item">
+                    <h3>How long does service dog training take?</h3>
+                    <p>Service dog training typically takes 1-2 years for the dog's initial training, plus additional time for handler training and bonding. Some specialized tasks may require longer training periods. The timeline depends on the specific tasks needed and the organization providing training.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Can I train my own service dog?</h3>
+                    <p>Yes, under the ADA, you can train your own service dog. However, this requires significant knowledge, skill, and time. Many people choose professional organizations because trainers have expertise in behavior, task training, and public access behavior.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>What are my responsibilities as a service dog handler?</h3>
+                    <p>Your responsibilities include: keeping the dog under control at all times, training the dog to perform its tasks reliably, maintaining the dog's health and wellbeing, cleaning up after the dog in public, following business policies, and respecting others' personal space.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Can a service dog be removed from public access?</h3>
+                    <p>Yes, a service dog can be removed if: (1) it is not under control or is disruptive, (2) it poses a direct threat to health or safety, or (3) the handler is unable or unwilling to control it. However, the dog cannot be removed based on breed, allergies of other patrons, or lack of certification.</p>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <h2>Still Have Questions?</h2>
+                <p>Can't find the answer you're looking for? <a href="contact.html">Contact us</a> for more information.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Service Dog Law & Support &copy; 2024 - Ian Crabtree</p>
+            <p><a href="laws.html">Laws & Rights</a> | <a href="blog.html">Blog</a> | <a href="contact.html">Contact</a></p>
+            <div class="social">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/facebook.svg" alt="fb icon">
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/twitter.svg" alt="twitter icon">
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/instagram.png" alt="instagram icon">
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
